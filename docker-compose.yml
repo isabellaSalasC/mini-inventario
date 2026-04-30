@@ -1,10 +1,8 @@
 services:
   api:
     build: ./api
-    ports:
-      - "3000:3000"
     expose:
-      - 3000
+      - "3000"
     environment:
       - DB_HOST=mysql
       - DB_USER=root
